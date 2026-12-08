@@ -1,6 +1,3 @@
-Az önce iç içe kod bloğu olduğu için kopyalama bozulmuştu; aşağıdaki bloğun sağ üstündeki **Kopyala** butonuna basıp doğrudan GitHub'daki `README.md` dosyana yapıştırabilirsin:
-
-```markdown
 # 🌸 DeepLearning-IrisClassification
 
 [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/elifduman/iris-project?scriptVersionId=379758002)
@@ -108,5 +105,3 @@ This project implements a multi-class classification model using an **Artificial
 * Scikit-learn
 * NumPy & Pandas
 * Matplotlib & Seaborn
-
-```
